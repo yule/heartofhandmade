@@ -1,6 +1,6 @@
 shop_enabled: false
 
-announcement_enabled: true
+announcement_enabled: false
 contact_form_enabled: true
 announcement_message: "The shop will be closed today (2 December) due to illness"
 
